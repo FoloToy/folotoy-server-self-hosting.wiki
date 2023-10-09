@@ -37,3 +37,20 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 修改 `roles.json` 里面 `max_message_count` 这个参数为一个大于0的数值，比如改成 `50`，这样表示上下文支持 50 次对话
 
 在修改好 `roles.json` 之后，参考[第 3 条](#3-修改-rolesjson-后如何生效)使修改生效
+
+## 6. 语音对话间隔时间长或者出现丢失
+
+可以通过 AWS CloudFront CDN 加速来改善这种情况，最好的方式是换网速快的主机，如果 ping 值 200ms 以下，可以不用配置 CDN
+
+配置 CDN 视频教程：
+
+* [YouTube](https://www.youtube.com/watch?v=frfVUooWYIM)
+* [Bilibili](https://www.bilibili.com/video/BV17G411m7rn/?spm_id_from=333.999.0.0&vd_source=c136ccc9c1aa8d8b8723abf57c945bf5)
+
+## 7. EMQX 后台看到未知客户端登录
+
+需要对 EMQX 做一些安全配置，视频教程
+
+* [YouTube](https://www.youtube.com/watch?v=3yW5260OTwY)
+* [Bilibili](https://www.bilibili.com/video/BV1S94y1b74y)
+
