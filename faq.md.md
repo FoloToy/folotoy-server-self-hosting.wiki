@@ -14,14 +14,26 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 
 ## 2. 连接刷机 USB 线后，看不到串口设备
 
-* 请确认玩具是否已经开机，刷机需要在通电开机时进行
-* 请确认刷机线时候为玩具配套的数据线，有些 USB 线只有充电功能，没有数据功能，需要使用有数据功能的 USB 线
+* 请确认玩具是否已经开机，刷机需要在通电开机状态下进行
+* 请确认刷机线是否为玩具配套的数据线，有些 USB 线只有充电功能，没有数据功能，需要使用有数据功能的 USB 线
 * 如果是 Windows 系统，如果插入 USB 线后无法找到串口设备，请尝试安装驱动
 * MacOS 不需要安装驱动，MacOS 刷机波特率可以选择 460800 或者更低
 * 请使用最新版 Chrome 或者 Edge 浏览器访问刷机工具来刷机 
 
+## 3. 修改 `roles.json` 后如何生效
+
+在 folotoy-server-self-hosting 目录下执行 `sudo docker compose restart` 重启服务。
+
+**注意：** 重启服务之后，玩具也需要关机重开或者按一次任意角色切换键来重新连接服务器
+
+## 4. 修改 `docker-compose.yml` 后如何生效
+
+在 folotoy-server-self-hosting 目录下执行 `sudo docker compose up -d` 重启服务。
+
+**注意：** 重启服务之后，玩具也需要关机重开或者按一次任意角色切换键来重新连接服务器
+ 
 ## 3. 对话不支持上下文
 
 修改 `roles.json` 里面 `max_message_count` 这个参数为一个大于0的数值，比如改成 `50`，这样表示上下文支持 50 次对话
 
-在修改好 `roles.json` 之后，需要执行命令 `sudo docker compose restart` 来重启服务。重启服务之后，玩具也需要关机重开或者按一下任意角色切换键
+在修改好 `roles.json` 之后，参考[第 3 条](#3.-修改-`roles.json`-后如何生效)使修改生效
