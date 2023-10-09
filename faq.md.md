@@ -32,8 +32,8 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 
 **注意：** 重启服务之后，玩具也需要关机重开或者按一次任意角色切换键来重新连接服务器
  
-## 3. 对话不支持上下文
+## 5. 对话不支持上下文
 
 修改 `roles.json` 里面 `max_message_count` 这个参数为一个大于0的数值，比如改成 `50`，这样表示上下文支持 50 次对话
 
-在修改好 `roles.json` 之后，参考[第 3 条](#3.-修改-`roles.json`-后如何生效)使修改生效
+在修改好 `roles.json` 之后，参考[第 3 条](#3-修改-rolesjson-后如何生效)使修改生效
