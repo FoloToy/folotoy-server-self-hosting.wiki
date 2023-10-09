@@ -19,3 +19,9 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 * 如果是 Windows 系统，如果插入 USB 线后无法找到串口设备，请尝试安装驱动
 * MacOS 不需要安装驱动，MacOS 刷机波特率可以选择 460800 或者更低
 * 请使用最新版 Chrome 或者 Edge 浏览器访问刷机工具来刷机 
+
+## 3. 对话不支持上下文
+
+修改 `roles.json` 里面 `max_message_count` 这个参数为一个大于0的数值，比如改成 `50`，这样表示上下文支持 50 次对话
+
+在修改好 `roles.json` 之后，需要执行命令 `sudo docker compose restart` 来重启服务。重启服务之后，玩具也需要关机重开或者按一下任意角色切换键
