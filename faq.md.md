@@ -54,3 +54,11 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 * [YouTube](https://www.youtube.com/watch?v=3yW5260OTwY)
 * [Bilibili](https://www.bilibili.com/video/BV1S94y1b74y)
 
+## 8. 如何查看服务器日志
+
+在部署目录下执行 `sudo docker compose logs -f`，按 Ctrl+C 退出。 
+
+日志文件所在位置：`/var/lib/docker/containers/{container-id}/{container-id}-json.log` , 
+执行命令 `sudo docker ps` 查看 container-id 前 12 个字符
+
+<img src="https://github.com/FoloToy/folotoy-server-self-hosting/assets/1455685/6b75dab4-8f71-411f-a266-0ad43824df82" width="50%">
