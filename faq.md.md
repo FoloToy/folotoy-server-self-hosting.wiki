@@ -62,3 +62,17 @@ folotoy-server-self-hosting 默认的配置 docker-compose.yml 中，使用了 1
 执行命令 `sudo docker ps` 查看 container-id 前 12 个字符
 
 <img src="https://github.com/FoloToy/folotoy-server-self-hosting/assets/1455685/6b75dab4-8f71-411f-a266-0ad43824df82" width="50%">
+
+## 9. 如何修改服务程序日志级别为 DEBUG
+
+修改 `docker-compose.yml` 配置，修改之后需要参考前面步骤重启容器：
+
+把
+```
+LOG_LEVEL: INFO
+```
+为
+
+```
+LOG_LEVEL: DEBUG
+```
